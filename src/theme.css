@@ -1,0 +1,137 @@
+/* App-wide look: the sky blue, white and dark text design approved on the owner home page.
+   Imported after index.css. To go back to the old look, remove the "./theme.css" line in main.jsx. */
+
+:root {
+  --qs-section: #ddf2fd;
+  --qs-border: #addcf7;
+  --qs-primary: #2a9fe0;
+  --qs-primary-dark: #0874b8;
+  --qs-navy: #064a7a;
+  --qs-heading: #04172b;
+  --qs-text: #0c2137;
+  --qs-muted: #1f3650;
+
+  /* the variables used by the shared buttons, inputs and pop-ups (hsl) */
+  --foreground: 211 83% 9%;
+  --card-foreground: 211 83% 9%;
+  --popover-foreground: 211 83% 9%;
+  --primary: 204 90% 25%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 202 84% 93%;
+  --secondary-foreground: 204 90% 20%;
+  --muted: 202 84% 93%;
+  --muted-foreground: 212 44% 22%;
+  --accent: 202 84% 93%;
+  --accent-foreground: 204 90% 20%;
+  --border: 202 76% 83%;
+  --input: 202 70% 78%;
+  --ring: 204 90% 35%;
+}
+
+/* ---------- Page background ---------- */
+body {
+  background-color: #c9e9fb;
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%201440%20900%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%20170C220%2060%20430%20290%20720%20190S1200%2030%201440%20130V330C1180%20230%20960%20390%20690%20370S220%20250%200%20360Z%27%20fill%3D%27%23a3daf6%27%20fill-opacity%3D%27.75%27%2F%3E%3Cpath%20d%3D%27M0%20330C260%20250%20420%20440%20760%20390S1220%20250%201440%20330V430C1180%20370%20940%20520%20720%20490S260%20380%200%20450Z%27%20fill%3D%27%23ffffff%27%20fill-opacity%3D%27.45%27%2F%3E%3Cpath%20d%3D%27M0%20640C260%20530%20470%20730%20760%20650S1220%20470%201440%20560V770C1200%20690%20980%20830%20760%20810S260%20690%200%20800Z%27%20fill%3D%27%2393d1f4%27%20fill-opacity%3D%27.7%27%2F%3E%3Cpath%20d%3D%27M0%20800C300%20720%20520%20880%20840%20830S1260%20720%201440%20770V860C1180%20830%201000%20900%20760%20890S260%20840%200%20870Z%27%20fill%3D%27%23ffffff%27%20fill-opacity%3D%27.45%27%2F%3E%3C%2Fsvg%3E");
+  background-size: 100% 900px;
+  background-position: top;
+  background-repeat: repeat-y;
+}
+
+/* full-page wrappers and page sections let the blue background show */
+.min-h-screen.bg-white,
+.min-h-screen.bg-gray-50,
+.min-h-screen.bg-zinc-100,
+section.bg-white:not([class*="rounded"]),
+section.bg-gray-50:not([class*="rounded"]) { background-color: transparent; }
+.min-h-screen.bg-gradient-to-br { background-image: none; }
+
+/* ---------- Headers ---------- */
+header.bg-white,
+header[class*="bg-white/"] {
+  background-color: rgba(212, 237, 251, 0.95);
+  border-color: var(--qs-border);
+}
+
+/* ---------- Dark, easy to read text ---------- */
+.text-gray-900, .text-gray-800, .text-slate-900, .text-slate-800,
+.text-zinc-900, .text-zinc-800 { color: var(--qs-heading); }
+.text-gray-700, .text-gray-600, .text-slate-700, .text-slate-600,
+.text-zinc-700, .text-zinc-600 { color: var(--qs-text); }
+.text-gray-500, .text-gray-400, .text-slate-500, .text-slate-400,
+.text-zinc-500, .text-zinc-400 { color: var(--qs-muted); }
+.text-xs { font-weight: 500; }
+
+/* on dark surfaces (full screen picture viewers, dark buttons) light text stays light */
+[class*="bg-black/8"] .text-gray-400, [class*="bg-black/9"] .text-gray-400,
+.bg-black .text-gray-400, .bg-gray-900 .text-gray-400 { color: #d1d5db; }
+
+/* ---------- Borders, links and main buttons ---------- */
+.border-gray-100, .border-gray-200, .border-gray-300 { border-color: var(--qs-border); }
+.text-indigo-600, .text-indigo-700 { color: var(--qs-primary-dark); }
+button.bg-gray-900, button.bg-black, a.bg-gray-900, a.bg-black,
+button.bg-indigo-600, a.bg-indigo-600 { background-color: var(--qs-navy); color: #ffffff; }
+button.bg-gray-900:hover, button.bg-black:hover, a.bg-gray-900:hover, a.bg-black:hover,
+button.bg-indigo-600:hover, a.bg-indigo-600:hover { background-color: var(--qs-heading); }
+
+/* the loading screen also shows the blue background */
+div[class*="min-h-[70vh]"].bg-gray-50, div[class*="min-h-[60vh]"].bg-gray-50,
+div[class*="min-h-[80vh]"].bg-gray-50, div[class*="h-screen"].bg-gray-50 { background-color: transparent; }
+
+/* the logo file has a white box around it: blend it into the blue */
+img[src$="qshopn.png"] { mix-blend-mode: multiply; }
+
+/* the product grid area of the customer shop */
+div.grid.grid-cols-12.bg-gray-50 { background-color: transparent; }
+
+/* ---------- Soft blue fill for the boxes inside cards (and table rows) ---------- */
+[class*="rounded"].bg-gray-50:not(.min-h-screen),
+[class*="rounded"].bg-slate-50:not(.min-h-screen),
+tr.bg-gray-50 {
+  background-color: #e8f5fd;
+}
+[class*="rounded"].bg-gray-50:not(.min-h-screen) { box-shadow: inset 0 0 0 1px #cde8fa; }
+tr.bg-gray-50:hover { background-color: #d9eefc; }
+
+/* cart, checkout, payment and confirmation pages use a tall grey wrapper */
+div.bg-gray-50[class*="min-h-["] { background-color: transparent; }
+
+/* one button colour everywhere: the bright blue buttons become the same navy */
+button.bg-blue-600, a.bg-blue-600 { background-color: var(--qs-navy); }
+button.bg-blue-600:hover, a.bg-blue-600:hover { background-color: var(--qs-heading); }
+
+/* ---------- Cards lift a little when the mouse is over them ---------- */
+:is(.rounded-xl, .rounded-2xl, .rounded-3xl):is(.bg-white, .shadow, .shadow-sm, .shadow-md, .shadow-lg, .shadow-xl, [class*="from-white"]):not(button, a, input, select, textarea, header, aside, form, table, .fixed, .absolute, .sticky, :has(.fixed), :has(table), :has(input, select, [role="combobox"]), :has(h1), .no-lift) {
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+@media (hover: hover) {
+  :is(.rounded-xl, .rounded-2xl, .rounded-3xl):is(.bg-white, .shadow, .shadow-sm, .shadow-md, .shadow-lg, .shadow-xl, [class*="from-white"]):not(button, a, input, select, textarea, header, aside, form, table, .fixed, .absolute, .sticky, :has(.fixed), :has(table), :has(input, select, [role="combobox"]), :has(h1), .no-lift):hover {
+    transform: translateY(-4px);
+    border-color: var(--qs-primary) !important;
+    box-shadow: 0 14px 28px rgba(8, 116, 184, 0.24) !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.rounded-xl, .rounded-2xl, .rounded-3xl):hover { transform: none !important; }
+}
+
+/* ---------- Tables: soft blue rows that light up under the mouse ---------- */
+@media screen {
+  table thead, table thead tr, table thead th { background-color: #d9eefc !important; }
+  table tbody tr { background-color: #eef8fe !important; transition: background-color 0.15s ease, box-shadow 0.15s ease; }
+  table tbody tr:nth-child(even) { background-color: #e5f4fd !important; }
+  table tbody tr:active { background-color: #cfe9fb !important; box-shadow: inset 4px 0 0 var(--qs-primary-dark); }
+}
+@media screen and (hover: hover) {
+  table tbody tr:hover { background-color: #cfe9fb !important; box-shadow: inset 4px 0 0 var(--qs-primary-dark); }
+}
+
+/* ---------- Phones and tablets have no mouse: show the same effect while a finger is on it ---------- */
+@media (hover: none) {
+  :is(.rounded-xl, .rounded-2xl, .rounded-3xl):is(.bg-white, .shadow, .shadow-sm, .shadow-md, .shadow-lg, .shadow-xl, [class*="from-white"]):not(button, a, input, select, textarea, header, aside, form, table, .fixed, .absolute, .sticky, :has(.fixed), :has(table), :has(input, select, [role="combobox"]), :has(h1), .no-lift):active {
+    transform: scale(0.99);
+    border-color: var(--qs-primary) !important;
+    box-shadow: 0 8px 18px rgba(8, 116, 184, 0.24) !important;
+  }
+  aside nav a:active { background-color: #d9eefc; box-shadow: inset 4px 0 0 var(--qs-primary-dark); }
+  button:active, a.rounded-lg:active, a.rounded-xl:active { filter: brightness(0.92); }
+}

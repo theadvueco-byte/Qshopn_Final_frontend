@@ -1,0 +1,19 @@
+# Allow Google's specific favicon crawler
+User-agent: Googlebot-Image
+Allow: /icns-48.jpeg
+Allow: /icns-192.png
+Allow: /icns.png
+Allow: /favicon.ico
+
+User-agent: googlebot-favicon
+Allow: /
+
+# General rules for all other bots
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /dashboard/
+Disallow: /api/
+
+# Sitemap location
+Sitemap: https://www.qshopn.com/sitemap.xml

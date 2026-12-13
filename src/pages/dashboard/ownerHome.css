@@ -1,0 +1,215 @@
+/* Blue and white design for the owner HOME page only.
+   Everything is scoped to .qs-home (the home page wrapper), so other pages keep their look. */
+
+.qs-home,
+body:has(.qs-home) header {
+  --qs-background: #f3fbff;
+  --qs-card: #ffffff;
+  --qs-section: #ddf2fd;
+  --qs-border: #addcf7;
+  --qs-primary: #2a9fe0;
+  --qs-primary-dark: #0874b8;
+  --qs-navy: #064a7a;
+  --qs-heading: #04172b;
+  --qs-text: #0c2137;
+  --qs-muted: #1f3650;
+  --qs-success: #0b6b45;
+}
+
+/* Small grey texts: a little heavier so they are easy to read */
+.qs-home .text-xs,
+.qs-home .text-sm.italic,
+body:has(.qs-home) header .text-xs { font-weight: 500; }
+
+/* ---------- Page background with soft waves ---------- */
+.qs-home {
+  background-color: #c9e9fb;
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%201440%20900%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%20170C220%2060%20430%20290%20720%20190S1200%2030%201440%20130V330C1180%20230%20960%20390%20690%20370S220%20250%200%20360Z%27%20fill%3D%27%23a3daf6%27%20fill-opacity%3D%27.75%27%2F%3E%3Cpath%20d%3D%27M0%20330C260%20250%20420%20440%20760%20390S1220%20250%201440%20330V430C1180%20370%20940%20520%20720%20490S260%20380%200%20450Z%27%20fill%3D%27%23ffffff%27%20fill-opacity%3D%27.45%27%2F%3E%3Cpath%20d%3D%27M0%20640C260%20530%20470%20730%20760%20650S1220%20470%201440%20560V770C1200%20690%20980%20830%20760%20810S260%20690%200%20800Z%27%20fill%3D%27%2393d1f4%27%20fill-opacity%3D%27.7%27%2F%3E%3Cpath%20d%3D%27M0%20800C300%20720%20520%20880%20840%20830S1260%20720%201440%20770V860C1180%20830%201000%20900%20760%20890S260%20840%200%20870Z%27%20fill%3D%27%23ffffff%27%20fill-opacity%3D%27.45%27%2F%3E%3C%2Fsvg%3E");
+  background-size: 100% 900px;
+  background-repeat: repeat-y;
+}
+
+/* ---------- Header (only while the home page is shown) ---------- */
+body:has(.qs-home) header {
+  background: rgba(212, 237, 251, 0.95);
+  border-bottom-color: var(--qs-border);
+}
+body:has(.qs-home) header .text-gray-900,
+body:has(.qs-home) header .text-gray-700 { color: var(--qs-heading); }
+body:has(.qs-home) header .text-gray-500 { color: var(--qs-muted); }
+body:has(.qs-home) header .bg-primary { background: var(--qs-navy); }
+body:has(.qs-home) header .text-green-600 { color: var(--qs-primary-dark); }
+
+/* ---------- Text colours ---------- */
+.qs-home .text-gray-900,
+.qs-home .text-gray-800 { color: var(--qs-heading); }
+.qs-home .text-gray-700,
+.qs-home .text-gray-600 { color: var(--qs-text); }
+.qs-home .text-gray-500,
+.qs-home .text-gray-400 { color: var(--qs-muted); }
+.qs-home .text-green-600 { color: var(--qs-success); }
+.qs-home .border-gray-200 { border-color: var(--qs-border); }
+
+/* ---------- Cards ---------- */
+.qs-home .qs-card,
+.qs-home main .rounded-3xl:not(.qs-shop):not(.qs-banner) {
+  background: linear-gradient(150deg, #ffffff 0%, #ffffff 55%, #f0f9fe 100%);
+  border: 1px solid #b4def6;
+  border-radius: 18px;
+  box-shadow: 0 10px 24px rgba(6, 74, 122, 0.16);
+}
+
+.qs-home .qs-title {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+.qs-home .qs-title h4,
+.qs-home .qs-title h3 { color: var(--qs-heading); font-weight: 700; }
+.qs-home .qs-icon { color: var(--qs-primary-dark); flex-shrink: 0; }
+
+.qs-home .qs-plan-badge { background: var(--qs-section); color: var(--qs-primary-dark); }
+
+/* ---------- "Performance overview" bar ---------- */
+.qs-home .qs-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  background: linear-gradient(90deg, #a6daf6, #d3eefc 50%, #a6daf6);
+  border: 1px solid var(--qs-border);
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(8, 116, 184, 0.1);
+  padding: 1rem 1.5rem;
+}
+
+/* ---------- Locked (upgrade) cards ---------- */
+.qs-home .locked-card { border-style: solid; }
+.qs-home .locked-card.has-side-icon {
+  position: relative;
+  padding-left: 5.25rem;
+}
+.qs-home .locked-card.has-side-icon .locked-icon {
+  position: absolute;
+  left: 1.25rem;
+  top: 1.25rem;
+  display: flex;
+  height: 3.25rem;
+  width: 3.25rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: var(--qs-section);
+  color: var(--qs-primary-dark);
+}
+.qs-home .locked-title { display: flex; align-items: center; justify-content: center; gap: 0.5rem; }
+.qs-home .locked-title svg { color: var(--qs-primary-dark); }
+.qs-home .locked-btn {
+  align-self: center;
+  min-width: 11rem;
+  border: 1px solid var(--qs-primary);
+  border-radius: 9999px;
+  background: var(--qs-card);
+  color: var(--qs-primary-dark);
+  padding: 0.55rem 1.25rem;
+}
+.qs-home .locked-btn:hover { background: var(--qs-section); color: var(--qs-navy); }
+
+/* ---------- Sales summary ---------- */
+.qs-home .qs-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  text-align: left;
+}
+.qs-home .qs-summary-icon {
+  display: flex;
+  height: 3.25rem;
+  width: 3.25rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: var(--qs-section);
+  color: var(--qs-primary-dark);
+}
+.qs-home .qs-range {
+  margin-left: auto;
+  border: 1px solid var(--qs-border);
+  border-radius: 9999px;
+  background: var(--qs-card);
+  color: var(--qs-heading);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.5rem 1rem;
+}
+
+/* ---------- "Your public shop" card ---------- */
+.qs-home .qs-shop {
+  overflow: hidden;
+  border: 1px solid var(--qs-border);
+  border-radius: 20px;
+  background-color: #e5f5fd;
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20400%20200%27%20preserveAspectRatio%3D%27none%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%271%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%230266ac%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%231c9be4%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Cpath%20d%3D%27M0%200H400V150C330%20195%20270%20140%20190%20158S60%20200%200%20170Z%27%20fill%3D%27url(%23g)%27%2F%3E%3Cpath%20d%3D%27M0%200H400V84C320%20140%20250%2074%20170%20100S50%20142%200%20114Z%27%20fill%3D%27%23ffffff%27%20fill-opacity%3D%27.12%27%2F%3E%3C%2Fsvg%3E");
+  background-size: 100% 210px;
+  background-repeat: no-repeat;
+  box-shadow: 0 10px 26px rgba(8, 116, 184, 0.18);
+}
+.qs-home .qs-shop-head h3,
+.qs-home .qs-shop-head p { color: #ffffff; }
+.qs-home .qs-shop-code {
+  background: #e5f5fd;
+  color: var(--qs-heading);
+}
+.qs-home .qs-qr-box {
+  background: var(--qs-card);
+  border-color: var(--qs-section);
+  box-shadow: none;
+}
+.qs-home .qs-link { background: var(--qs-card); border-color: var(--qs-border); }
+.qs-home .qs-link p {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--qs-primary-dark);
+  font-weight: 600;
+}
+.qs-home .qs-link a { color: var(--qs-heading); }
+.qs-home .qs-share {
+  border-color: var(--qs-primary);
+  background: var(--qs-card);
+  color: var(--qs-primary-dark);
+}
+.qs-home .qs-share:hover { background: var(--qs-section); }
+.qs-home .qs-download { background: var(--qs-navy); color: #ffffff; }
+.qs-home .qs-download:hover { background: var(--qs-heading); }
+
+@media (min-width: 768px) {
+  .qs-home main .grid.overflow-x-auto { overflow: visible; }
+}
+
+/* ---------- Every card on the home page lifts under the mouse ---------- */
+.qs-home main :is(.rounded-3xl, .qs-banner):not(.fixed, .fixed *, :has(.fixed), :has(h1), .no-lift) {
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+@media (hover: hover) {
+  .qs-home main :is(.rounded-3xl, .qs-banner):not(.fixed, .fixed *, :has(.fixed), :has(h1), .no-lift):hover {
+    transform: translateY(-6px);
+    border-color: var(--qs-primary) !important;
+    border-style: solid !important;
+    box-shadow: 0 16px 32px rgba(8, 116, 184, 0.28) !important;
+  }
+  .qs-home .locked-icon { transition: transform 0.2s ease; }
+  .qs-home .locked-card:hover .locked-icon { transform: scale(1.12); }
+}
+/* phones have no mouse: show it while the card is touched */
+@media (hover: none) {
+  .qs-home main :is(.rounded-3xl, .qs-banner):not(.fixed, .fixed *, :has(.fixed), :has(h1), .no-lift):active {
+    transform: scale(0.99);
+    border-color: var(--qs-primary) !important;
+    box-shadow: 0 10px 22px rgba(8, 116, 184, 0.26) !important;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .qs-home main :is(.rounded-3xl, .qs-banner):hover { transform: none !important; }
+}

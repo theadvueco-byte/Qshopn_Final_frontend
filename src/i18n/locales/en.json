@@ -1,0 +1,1206 @@
+{
+  "common": {
+    "language": "Language"
+  },
+  "nav": {
+    "howItWorks": "How It Works",
+    "pricing": "Pricing",
+    "why": "Why Qshopn",
+    "contact": "Contact"
+  },
+  "auth": {
+    "signIn": "Sign In",
+    "signUpFree": "Sign Up Free"
+  },
+  "hero": {
+    "announcement": "Get your shop online in 60 seconds",
+    "titleLine1": "One link. One QR.",
+    "titleLine2": "A complete online shop.",
+    "description": "Create a real online store for your business and share it using a single link or QR code. Customers browse, add to cart, and place orders directly on your website — simple and fast.",
+    "createShop": "Create Your Shop Free",
+    "howItWorks": "See How It Works",
+    "noApp": "No apps required",
+    "noLogin": "No customer login needed",
+    "qrShop": "Scan QR & start shopping"
+  },
+  "how": {
+    "title": "From Setup to Sales — In a Few Steps",
+    "subtitle": "Everything you need to take your shop online and start selling.",
+    "steps": {
+      "account": {
+        "title": "Create your account",
+        "desc": "Sign up in seconds and access your shop dashboard instantly."
+      },
+      "setup": {
+        "title": "Set up shop & products",
+        "desc": "Add shop details, categories, products, pricing, and images."
+      },
+      "share": {
+        "title": "Share link or QR",
+        "desc": "Get one shop link and QR code to share anywhere."
+      },
+      "order": {
+        "title": "Customers browse & order",
+        "desc": "Customers scan, browse products, and place orders online."
+      },
+      "analytics": {
+        "title": "Track shop analytics",
+        "desc": "Monitor orders, product performance, and shop activity."
+      },
+      "chat": {
+        "title": "Customer chat support",
+        "desc": "Chat with customers via WhatsApp for delivery or support."
+      }
+    }
+  },
+  "why": {
+    "title": "Why Businesses Choose Qshopn",
+    "subtitle": "A better way to take your business online — simple, direct, and powerful.",
+    "block1": {
+      "title": "A real online shop — not just chats",
+      "desc": "Qshopn gives you a complete online store where customers can browse products, add to cart, and place orders — all from one link or QR code. WhatsApp is used only for direct communication, not as your storefront."
+    },
+    "block2": {
+      "title": "Simple for customers. Powerful for you.",
+      "desc": "Customers don’t need apps or accounts. They scan, browse, and order instantly. Meanwhile, you manage products, orders, and analytics from a clean dashboard designed for growing businesses."
+    },
+    "block3": {
+      "title": "Direct connection. Full control.",
+      "desc": "You talk directly with your customers on WhatsApp, accept payments via your own UPI, and fulfill orders your way. No commissions. No middlemen. Your business, your rules."
+    }
+  },
+  "pricing": {
+    "title": "Simple pricing. Built to grow with your business.",
+    "subtitle": "Start free. Upgrade only when your shop grows.",
+    "getStarted": "Get Started",
+    "freeTrial": {
+      "title": "Free Trial",
+      "badge": "FREE",
+      "duration": "30 days",
+      "features": [
+        "30 days free access",
+        "Basic sales dashboard",
+        "Add up to 5 products",
+        "Up to 50 orders / month",
+        "UPI & COD payments",
+        "Basic customer support"
+      ]
+    },
+    "retail": {
+      "title": "Retail",
+      "subtitle": "For small retail shops",
+      "duration": "/ month",
+      "features": [
+        "Sales dashboard with monthly graph",
+        "Add up to 30 products",
+        "Up to 100 orders / month",
+        "Product offers & stock alerts",
+        "PDF order export",
+        "Email support"
+      ]
+    },
+    "growth": {
+      "title": "Growth",
+      "subtitle": "For regular sellers",
+      "badge": "POPULAR",
+      "duration": "/ month",
+      "features": [
+        "Advanced analytics dashboard",
+        "Add up to 50 products",
+        "Up to 500 orders / month",
+        "Live order tracking",
+        "Excel & PDF export",
+        "Priority support"
+      ]
+    },
+    "business": {
+      "title": "Business",
+      "subtitle": "Best long-term value",
+      "badge": "BEST VALUE",
+      "duration": "/ year",
+      "footer": "₹249.9 / month effective",
+      "features": [
+        "Unlimited products & orders",
+        "Full analytics & forecasting",
+        "Bulk product uploads",
+        "Advanced shop branding",
+        "Dedicated premium support",
+        "Live order tracking with owner reports"
+      ]
+    }
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "subtitle": "Everything shop owners usually ask before starting",
+    "questions": [
+      {
+        "q": "Do customers need to login to place orders?",
+        "a": "No. Customers can browse products and place orders without creating any account or installing an app."
+      },
+      {
+        "q": "Is WhatsApp mandatory to use Qshopn?",
+        "a": "No. WhatsApp is optional and available only in selected plans. Orders can work fully without WhatsApp."
+      },
+      {
+        "q": "Can I control UPI & COD per product?",
+        "a": "Yes. Per-product payment control is available from Starter plan and above."
+      },
+      {
+        "q": "How fast can my shop go live?",
+        "a": "Most shops go live within 10 minutes after setup and verification."
+      }
+    ]
+  },
+  "contact": {
+    "ctaTitle": "Ready to launch your online shop?",
+    "ctaDesc": "Start your digital journey with Qshopn and sell directly to your customers — no apps, no complexity.",
+    "startShop": "Start Your Shop Free",
+    "businessLine": "Already powering businesses across India",
+    "title": "Contact",
+    "desc": "Got any question? Let’s talk about it. Enter your WhatsApp number to get started.",
+    "phonePlaceholder": "Enter your WhatsApp number",
+    "messagePlaceholder": "Tell us about your business (optional)",
+    "continue": "Continue",
+    "requestCallback": "Request Callback",
+    "sending": "Sending...",
+    "invalidPhone": "Enter valid phone number",
+    "success": "Request sent successfully!",
+    "error": "Something went wrong"
+  },
+  "footer": {
+    "description": "Your complete online shop in one link & QR. Sell directly to your customers.",
+    "copyright": "© Copyright 2026. All Rights Reserved by",
+    "explore": "Explore Links",
+    "company": "Company",
+    "account": "Account",
+    "legal": "Legal",
+    "companyLinks": [
+      {
+        "name": "Getting Started",
+        "href": "#"
+      },
+      {
+        "name": "How it Works?",
+        "href": "#how-it-works"
+      },
+      {
+        "name": "Pricing",
+        "href": "#pricing"
+      },
+      {
+        "name": "Blogs",
+        "href": "#"
+      }
+    ],
+    "accountLinks": [
+      {
+        "name": "Login",
+        "href": "/login"
+      },
+      {
+        "name": "Register",
+        "href": "/register"
+      },
+      {
+        "name": "Contact Us",
+        "href": "#contact"
+      },
+      {
+        "name": "Customer Support",
+        "href": "#contact"
+      }
+    ],
+    "legalLinks": [
+      {
+        "name": "Terms and Conditions",
+        "href": "/terms"
+      },
+      {
+        "name": "Privacy Policy",
+        "href": "/privacy"
+      },
+      {
+        "name": "Refund Policy",
+        "href": "/refund"
+      }
+    ]
+  },
+  "onboarding": {
+    "info": {
+      "title": "Tell us about your shop",
+      "description": "Basic details to set up your online store",
+      "shopName": "Shop Name",
+      "shopNamePlaceholder": "Eg. Fresh Mart, Qshopn Store",
+      "shopNameHelp": "This will be visible to your customers",
+      "category": "Shop Category",
+      "categoryHelp": "Helps us personalize features for your business",
+      "whatsapp": "Business WhatsApp Number",
+      "whatsappPlaceholder": "98xxx xx097",
+      "whatsappHelp": "Customers will contact you on this number",
+      "continue": "Continue →",
+      "continueLoading": "Saving & continuing…"
+    },
+    "address": {
+      "title": "Where is your shop located?",
+      "description": "We need your shop address to enable location-based features and help customers find you.",
+      "fullAddress": "Full Address",
+      "fullAddressPlaceholder": "123, MG Road, Chennai",
+      "fullAddressHelp": "Your complete shop address to help customers find you",
+      "landmark": "Landmark",
+      "landmarkPlaceholder": "Colony, street, nearby popular place",
+      "landmarkHelp": "Helps customers locate your shop",
+      "city": "City",
+      "cityPlaceholder": "Enter city name",
+      "pincode": "Pincode",
+      "pincodePlaceholder": "600001",
+      "upiId": "Owner UPI ID",
+      "upiIdPlaceholder": "example@okicici",
+      "upiIdHelp": "Used for receiving payments from your customers",
+      "continue": "Continue →",
+      "continueLoading": "Submitting & continuing…"
+    },
+    "branding": {
+      "title": "Brand your shop",
+      "description": "Add a shop photo, short bio, and Instagram ID to make your shop stand out.",
+      "logo": "Shop Logo",
+      "logoRequired": "Shop Logo is required",
+      "logoPlaceholder": "Upload a clear photo of your shop or logo",
+      "logoHelp": "A clear photo of your shop or logo helps customers recognize you",
+      "shortBio": "Short Bio",
+      "shortBioPlaceholder": "Tell customers about your store (max 120 characters)",
+      "shortBioHelp": "Keep it concise and engaging",
+      "instagramId": "Instagram ID",
+      "instagramIdPlaceholder": "@yourstore",
+      "instagramIdHelp": "Optional, but helps customers follow your store"
+    },
+    "location": {
+      "title": "Capture your shop location",
+      "description": "We need to capture your shop's live location to enable location-based features and help customers find you.",
+      "captureLocation": "Capture Location",
+      "shopLocationHelp": "We will capture your shop's live location using your device's GPS. Please allow location access when prompted.",
+      "shopPhoto": "Shop Photo",
+      "shopPhotoHelp": "A clear photo of your shop helps customers recognize you",
+      "shopPhotoPlaceholder": "Upload a clear photo of your shop or logo",
+      "geolocationNotSupported": "Location access is not supported on this device",
+      "locationPermissionDenied": "Location permission denied. Please allow location access in your browser settings.",
+      "locationUnavailable": "Location information is unavailable. Try again.",
+      "locationTimeout": "Location request timed out. Please retry.",
+      "locationCaptureFailed": "Unable to capture live location",
+      "capturingLocation": "Capturing location… Please allow location access when prompted.",
+      "captureButton": "Capture Location",
+      "location": "Location",
+      "retryButton": "Retry Location Capture",
+      "retryLocationCapture": "Retry location capture",
+      "gpsLocationRequired": "Please allow location access so we can capture your shop's location",
+      "shopPhotoRequired": "Shop photo is required",
+      "uploadFailed": "Upload failed. Please try again.",
+      "capturingLive": "Capturing live location…",
+      "continue": "Continue →",
+      "submitting": "Submitting... Moving to next step"
+    },
+    "upi": {
+      "title": "Verify your UPI",
+      "verifyUpi": "Verify your UPI to activate your shop",
+      "upiDescription": "A ₹1 UPI payment is required to verify ownership.",
+      "upiInfo": "A ₹1 UPI payment is required to verify ownership.",
+      "upiRefundInfo": "This amount will be fully refunded after admin approval.",
+      "scanQrCode": "Scan using any UPI app to pay ₹1",
+      "openInApp": "Open UPI App",
+      "dragFile": "Click or drag file to upload",
+      "acceptedFormats": "Accepted formats: JPG, PNG (max 2MB)",
+      "submitting": "Submitting...",
+      "finishOnboarding": "Finish Onboarding",
+      "fetchingUpiLink": "Generating UPI link…",
+      "fetchUpiLinkFailed": "Failed to generate UPI link. Please try again.",
+      "uploadScreenshot": "Upload Payment Screenshot",
+      "submittingVerification": "Submitting verification...",
+      "verificationFailed": "Verification failed. Please try again.",
+      "verificationSubmitted": "Verification submitted. The admin will review it."
+    },
+    "steps": [
+      "Info",
+      "Address",
+      "Branding",
+      "Location",
+      "UPI Verify"
+    ],
+    "errors": {
+      "submitFailed": "Could not save. Please try again.",
+      "shopNameRequired": "Please enter your shop name",
+      "categoryRequired": "Please choose a shop category",
+      "whatsappInvalid": "Enter a valid 10 digit WhatsApp number",
+      "addressRequired": "Please enter the full address",
+      "cityRequired": "Please enter the city",
+      "pincodeInvalid": "Enter a valid 6 digit pincode",
+      "logoInvalidType": "Please choose an image file",
+      "fileTooLarge": "The file is too large (maximum 2 MB)"
+    },
+    "category": {
+      "label": "Shop Category",
+      "placeholder": "Search or select category",
+      "noResult": "No category found"
+    }
+  },
+  "onboardingModel": {
+    "welcome": "Welcome to QShop",
+    "skip": "Skip",
+    "highlights": "Key Highlights",
+    "enterDashboard": "Enter Dashboard",
+    "back": "Back",
+    "next": "Next",
+    "title": "Terms & Conditions",
+    "loading": "Loading...",
+    "accept": "I agree to the Terms & Conditions"
+  },
+  "onboardingSlides": [
+    {
+      "title": "Dashboard Overview",
+      "description": "See a complete snapshot of your business.",
+      "images": [
+        {
+          "src": "/features/launch/overview.png",
+          "points": [
+            "Get a complete overview of sales and revenue",
+            "View key performance indicators at a glance"
+          ]
+        },
+        {
+          "src": "/features/launch/alert.png",
+          "points": [
+            "Receive real-time business alerts",
+            "Stay updated with important performance notifications"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Product Management",
+      "description": "Control and organize your product catalog.",
+      "images": [
+        {
+          "src": "/features/launch/product-add.png",
+          "points": [
+            "Add new products with detailed information",
+            "Edit product details anytime"
+          ]
+        },
+        {
+          "src": "/features/launch/festival-offer.png",
+          "points": [
+            "Create special festival and promotional offers",
+            "Apply discounts to boost seasonal sales"
+          ]
+        },
+        {
+          "src": "/features/launch/cate-add.png",
+          "points": [
+            "Create and manage product categories",
+            "Organize items for better customer browsing"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Orders Handling",
+      "description": "Manage and track every order efficiently.",
+      "images": [
+        {
+          "src": "/features/launch/order-tabs.png",
+          "points": [
+            "Filter orders by status (New, Paid, Completed, etc.)",
+            "Quickly navigate between order tabs"
+          ]
+        },
+        {
+          "src": "/features/launch/order-whatsapp.png",
+          "points": [
+            "Contact customers directly via WhatsApp",
+            "Send instant order updates"
+          ]
+        },
+        {
+          "src": "/features/launch/order-cancel.png",
+          "points": [
+            "Cancel or update order status easily",
+            "Maintain clear order history records"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Customers & Reports",
+      "description": "Understand and grow your customer base.",
+      "images": [
+        {
+          "src": "/features/launch/orders-report.png",
+          "points": [
+            "Generate detailed monthly order reports",
+            "Receive automated reports via email"
+          ]
+        },
+        {
+          "src": "/features/launch/order-tracking.png",
+          "points": [
+            "Provide live tracking for customer orders",
+            "Monitor delivery progress in real time"
+          ]
+        },
+        {
+          "src": "/features/launch/shop-details.png",
+          "points": [
+            "Update shop details anytime",
+            "Manage business information easily"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Get Started",
+      "description": "You are ready to start using QShop.",
+      "images": [
+        {
+          "src": "/features/launch/overview.png",
+          "points": [
+            "Start managing your shop online",
+            "Grow your business with powerful tools"
+          ]
+        }
+      ]
+    }
+  ],
+  "onboardingTerms": {
+    "title": "Terms & Conditions",
+    "effectiveDate": "Effective Date",
+    "intro": "These Terms & Conditions (\"Terms\") govern your access to and use of QShop, a Software-as-a-Service (SaaS) platform operated by Synix Technologies (\"Company\", \"we\", \"our\", or \"us\"). By accessing or using our services, you agree to be bound by these Terms.",
+    "sections": {
+      "definitions": {
+        "title": "1. Definitions",
+        "content": "Service refers to the QShop platform, website, APIs, and related software.User refers to any individual or business accessing the Service.Subscription Plan refers to the pricing plan selected by the User."
+      },
+      "eligibility": {
+        "title": "2. Eligibility",
+        "content": "You must be at least 18 years old and legally capable of entering into binding contracts to use this Service."
+      },
+      "account": {
+        "title": "3. Account Registration",
+        "content": "You are responsible for maintaining the confidentiality of your account credentials. All activities under your account are your responsibility. You must provide accurate and complete information."
+      },
+      "payments": {
+        "title": "4. Subscription & Payments",
+        "content": "Access to certain features requires a paid subscription. All fees are billed according to your selected plan. Payments are non-refundable unless otherwise stated in our Refund Policy."
+      },
+      "acceptableUse": {
+        "title": "5. Acceptable Use Policy",
+        "points": [
+          "Upload unlawful, harmful, or misleading content",
+          "Attempt unauthorized access to the platform",
+          "Interfere with system security or performance",
+          "Violate any applicable local, national, or international laws"
+        ]
+      },
+      "ip": {
+        "title": "6. Intellectual Property",
+        "content": "All platform software, branding, design, and content remain the exclusive property of Synix Technologies."
+      },
+      "privacy": {
+        "title": "7. Data & Privacy",
+        "content": "We process your data according to our Privacy Policy. You retain ownership of your business/store data."
+      },
+      "availability": {
+        "title": "8. Service Availability",
+        "content": "We strive to maintain high uptime but do not guarantee uninterrupted service."
+      },
+      "termination": {
+        "title": "9. Termination",
+        "content": "We may suspend or terminate your account if you violate these Terms."
+      },
+      "liability": {
+        "title": "10. Limitation of Liability",
+        "content": "Synix Technologies shall not be liable for indirect damages arising from your use of the Service."
+      },
+      "indemnification": {
+        "title": "11. Indemnification",
+        "content": "You agree to indemnify and hold harmless Synix Technologies from claims arising from misuse of the platform."
+      },
+      "law": {
+        "title": "12. Governing Law",
+        "content": "These Terms are governed by the laws of India."
+      },
+      "changes": {
+        "title": "13. Changes to Terms",
+        "content": "We may update these Terms at any time. Continued use means acceptance."
+      },
+      "contact": {
+        "title": "14. Contact Information",
+        "content": "For questions regarding these Terms contact: support@synix.in"
+      }
+    },
+    "acknowledge": "By using QShop, you acknowledge that you have read and agreed to these Terms & Conditions.",
+    "accept": "I agree to the Terms & Conditions"
+  },
+  "login": {
+    "welcomeTitle": "Welcome to Qshopn Live",
+    "welcomeDesc": "Login to manage your shop & orders",
+    "emailLabel": "Enter Your Email",
+    "passwordLabel": "Password",
+    "loginButton": "Login",
+    "loginLoading": "Login... Please wait",
+    "forgotPassword": "Forgot password?",
+    "signupText": "Don't have an account?",
+    "signupLink": "Sign Up",
+    "welcomeBack": "Welcome back!",
+    "completeOnboarding": "Please complete onboarding",
+    "loginTimeout": "Login is taking too long. Please check your connection and try again.",
+    "loginFailed": "Login failed. Try again later.",
+    "verifyNow": "Verify your email now"
+  },
+  "forgotPassword": {
+    "title": "Forgot Password",
+    "subtitle": "Secure password recovery",
+    "emailPlaceholder": "Enter registered email",
+    "sendOtp": "Send OTP",
+    "otpPlaceholder": "Enter OTP",
+    "verifyOtp": "Verify OTP",
+    "newPassword": "New password",
+    "resetPassword": "Reset Password",
+    "success": "Password reset successful",
+    "otpSent": "OTP sent to your email. Please check your inbox and spam folder.",
+    "otpVerified": "OTP verified successfully",
+    "spamNote": "If you don't see the email, check your spam folder.",
+    "sending": "Sending...",
+    "verifying": "Verifying...",
+    "resetting": "Resetting...",
+    "timeout": "The server is taking too long. Please try again.",
+    "sendFailed": "Failed to send OTP",
+    "invalidOtp": "Invalid OTP",
+    "resetFailed": "Reset failed"
+  },
+  "landing": {
+    "headline": "One link. One QR. A complete online shop.",
+    "description": "Bring your business online in minutes with Qshopn.",
+    "loginButton": "Login"
+  },
+  "authLayout": {
+    "sideTitle": "Manage your shop easily",
+    "sideDesc": "Track orders, payments & customers in one dashboard."
+  },
+  "register": {
+    "title": "Create your Qshopn account",
+    "subtitle": "Sign in to get your shop online today",
+    "fullName": "Full Name",
+    "fullNamePlaceholder": "Robert Downey Jr",
+    "phone": "Mobile Number",
+    "phoneInvalid": "Please enter a valid mobile number",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "captchaPlaceholder": "Enter code",
+    "captchaError": "Verification code does not match",
+    "termsText": "I agree to the",
+    "terms": "Terms",
+    "privacy": "Privacy Policy",
+    "refund": "Refund Policy",
+    "registerButton": "Register & Send OTP",
+    "sendingOtp": "Sending OTP...",
+    "fullNameRequired": "Full name is required",
+    "emailRequired": "Email is required",
+    "emailInvalid": "Please enter a valid email address",
+    "captchaLocked": "Enter a valid password first",
+    "refreshCaptcha": "Get a new code",
+    "showPassword": "Show password",
+    "hidePassword": "Hide password",
+    "timeout": "The server is taking too long. Please try again.",
+    "failed": "Registration failed. Please try again."
+  },
+  "otp": {
+    "title": "Verify OTP",
+    "subtitle": "Enter the 6-digit OTP sent to {{email}}",
+    "submit": "Verify & Create Account",
+    "loading": "Account Creating...",
+    "invalid": "Invalid OTP",
+    "enterComplete": "Please enter complete OTP",
+    "success": "Account created successfully",
+    "verifying": "Verifying OTP...",
+    "resend": "Resend code",
+    "resendIn": "Resend code in {{seconds}}s",
+    "resent": "A new code was sent to your email",
+    "resendFailed": "Could not send a new code. Please try again.",
+    "noEmail": "Email not found. Please register again.",
+    "checkSpam": "Did not get it? Check your spam folder or ask for a new code."
+  },
+  "registerPage": {
+    "headline": "Start selling online in minutes",
+    "description": "One link. One QR. A complete online shop for your business."
+  },
+  "ownerSubscriptionPage": {
+    "currentSubscription": "Current Subscription",
+    "managePlan": "Manage your active plan and billing details",
+    "availablePlans": "Available Plans",
+    "choosePlan": "Choose a plan that fits your business growth",
+    "plan": "Plan",
+    "startDate": "Start Date",
+    "expiryDate": "Expiry Date",
+    "paymentMethod": "Payment Method",
+    "billingCycle": "Billing Cycle",
+    "balanceDue": "Balance Due",
+    "upgrade": "Upgrade",
+    "renew": "Renew",
+    "downloadInvoice": "Download Invoice",
+    "billingHistory": "Billing History",
+    "invoice": "Invoice",
+    "date": "Date",
+    "time": "Time",
+    "planColumn": "Plan",
+    "amount": "Amount",
+    "payment": "Payment",
+    "status": "Status",
+    "page": "Page",
+    "of": "of",
+    "prev": "Prev",
+    "next": "Next",
+    "redirectingPayment": "Redirecting to secure payment...",
+    "dontRefresh": "Please do not refresh or close this page"
+  },
+  "dashboardHeader": {
+    "home": "Home",
+    "inventory": "Inventory",
+    "orders": "Orders",
+    "earnings": "Earnings",
+    "support": "Support",
+    "settings": "Settings",
+    "subscription": "Subscription",
+    "notifications": "Notifications",
+    "deleteAll": "Delete All",
+    "deleting": "Deleting...",
+    "deleteNotifications": "Delete Notifications",
+    "noNotifications": "No new notifications",
+    "sentBy": "Sent by",
+    "system": "System",
+    "logout": "Logout",
+    "shopLocation": "Shop location",
+    "loading": "Loading...",
+    "loadingLocation": "Loading location..."
+  },
+  "ownerSettings": {
+    "settings": "Settings",
+    "account": "Account",
+    "shop": "Shop",
+    "branding": "Branding",
+    "security": "Security",
+    "policies": "Policies",
+    "settingsTitle": "{{tab}} Settings",
+    "settingsDesc": "Manage and customize your {{tab}} preferences",
+    "ownerShopInfo": "Owner & Shop Information",
+    "location": "Location",
+    "socialBranding": "Social & Branding",
+    "subscription": "Subscription",
+    "ownerName": "Owner Name",
+    "email": "Email",
+    "shopName": "Shop Name",
+    "publicCode": "Public Code",
+    "category": "Category",
+    "whatsapp": "WhatsApp Number",
+    "area": "Area",
+    "city": "City",
+    "pincode": "Pincode",
+    "instagram": "Instagram ID",
+    "shortBio": "Short Bio",
+    "plan": "Plan",
+    "status": "Status",
+    "validTill": "Valid Till",
+    "shopStatus": "Shop Status",
+    "active": "Active",
+    "inactive": "Inactive",
+    "saveChanges": "Save Changes",
+    "shopSettings": "Shop Settings",
+    "activateShop": "Activate Shop",
+    "deactivateShop": "Deactivate Shop",
+    "currentStatus": "Current Status",
+    "enableShopVisibility": "Enable shop visibility",
+    "brandingTitle": "Branding",
+    "brandingDesc": "Customize how your shop appears to customers",
+    "bioPlaceholder": "A short description about your brand",
+    "logoRecommendation": "Recommended: PNG or JPG · Max 2MB · Square image works best",
+    "instagramHandle": "Instagram Handle",
+    "brandLogo": "Brand Logo",
+    "saveBranding": "Save Branding",
+    "dangerZone": "Danger Zone",
+    "manageAccountSecurity": "Manage account security, sensitive actions, and irreversible changes to your data.",
+    "deleteAccount": "Delete Account",
+    "deleteWarningTitle": "Deleting your account is permanent. Once confirmed:",
+    "deletePoint1": "All your personal data will be permanently erased.",
+    "deletePoint2": "Orders, products, and customer information will be lost.",
+    "deletePoint3": "Any active subscriptions will be canceled immediately.",
+    "deletePoint4": "This action cannot be undone or recovered.",
+    "deleteBackupWarning": "Please make sure to back up any important information before proceeding.",
+    "privacyPolicy": "Privacy Policy",
+    "privacyPoints": [
+      "Only essential user data is collected to operate the platform.",
+      "Personal information is securely stored and encrypted.",
+      "User data is never sold or shared without consent.",
+      "Payments are processed through trusted third-party gateways."
+    ],
+    "terms": "Terms & Conditions",
+    "termsPoints": [
+      "Users must provide accurate and up-to-date information.",
+      "Accounts must not be used for illegal or abusive activities.",
+      "We reserve the right to suspend or terminate misuse.",
+      "Platform features may change or improve over time."
+    ],
+    "refundPolicy": "Refund & Cancellation Policy",
+    "refundPoints": [
+      "Refund eligibility depends on the seller’s policy.",
+      "Confirmed or delivered orders may not be refundable.",
+      "Cancellations must be requested before order processing.",
+      "Approved refunds are processed within standard timelines."
+    ],
+    "shippingPolicy": "Shipping & Delivery Policy",
+    "shippingPoints": [
+      "Delivery timelines vary by location and seller.",
+      "Order tracking is provided where available.",
+      "Delays may occur due to logistics or external factors.",
+      "Incorrect delivery details may affect fulfillment."
+    ],
+    "paymentPolicy": "Payment Policy",
+    "paymentPoints": [
+      "Secure payments via UPI, cards, wallets, or COD.",
+      "All transactions are encrypted for safety.",
+      "Failed payments do not result in order confirmation.",
+      "Payment disputes must be raised within the allowed period."
+    ],
+    "userResponsibility": "User Responsibility Policy",
+    "userPoints": [
+      "Users are responsible for maintaining account security.",
+      "Orders must be reviewed before confirmation.",
+      "Fraudulent activities lead to permanent suspension.",
+      "Policy violations may result in restricted access."
+    ],
+    "copyright": "© Copyright 2025. All Rights Reserved by",
+    "title": "Delete Account",
+    "warning": "This action is permanent. All shop data, orders, and products will be deleted.",
+    "password": "Password",
+    "emailOtp": "Email OTP",
+    "passwordPlaceholder": "Enter your password",
+    "deleteButton": "Delete Permanently",
+    "deleting": "Deleting...",
+    "sendOtp": "Send OTP to Email",
+    "sendingOtp": "Sending OTP...",
+    "otpPlaceholder": "Enter 6-digit OTP",
+    "verifyDelete": "Verify & Delete",
+    "verifying": "Verifying...",
+    "otpFail": "Failed to send OTP",
+    "verifyFail": "Verification failed",
+    "success": "Account deleted successfully",
+    "businessUpdateSuccess": "Business info updated successfully",
+    "businessUpdateFail": "Failed to update business info",
+    "shopActivated": "Shop activated successfully",
+    "shopActivateFail": "Failed to activate shop",
+    "shopDeactivated": "Shop deactivated",
+    "shopDeactivateFail": "Failed to deactivate shop"
+  },
+  "ownerDashboardSupport": {
+    "title": "Support Center",
+    "description": "Manage customer issues and connect with Qshopn support efficiently",
+    "prioritySupport": "Priority Support enabled — faster responses & dedicated assistance.",
+    "standardSupport": "Standard Support — email & chat support during business hours.",
+    "lockedSupport": "Support access is locked. Upgrade your plan to get help when you need it.",
+    "customerQueries": "Customer Queries",
+    "adminSupport": "Admin Support",
+    "priorityLabel": "Priority Support",
+    "standardLabel": "Standard Support",
+    "footer": "All Rights Reserved",
+    "openTickets": "Open Tickets",
+    "closedTickets": "Closed Tickets",
+    "tickets": "tickets",
+    "noTickets": "No tickets available",
+    "ticketId": "Ticket ID",
+    "customerMessage": "Customer Message",
+    "response": "Response",
+    "created": "Created",
+    "responded": "Responded",
+    "reply": "Reply",
+    "respondTicket": "Respond to Ticket",
+    "respondDescription": "Provide an update or resolution for this request",
+    "ticketStatus": "Ticket Status",
+    "inProgress": "In Progress",
+    "resolved": "Resolved",
+    "yourResponse": "Your Response",
+    "responsePlaceholder": "Write a clear and helpful response...",
+    "cancel": "Cancel",
+    "submitResponse": "Submit Response",
+    "submitting": "Submitting...",
+    "raiseTicket": "Raise a Support Ticket",
+    "raiseTicketDesc": "Tell us what’s wrong — our team will respond quickly",
+    "selectIssueType": "Select Issue Type",
+    "complaint": "Complaint",
+    "query": "Query",
+    "refund": "Refund",
+    "suggestion": "Suggestion",
+    "describeIssue": "Describe your issue in detail...",
+    "submitTicket": "Submit Ticket",
+    "noOpenTickets": "No open tickets",
+    "noClosedTickets": "No closed tickets",
+    "raisedBy": "Raised by",
+    "supportResponse": "Support Response",
+    "resolution": "Resolution",
+    "validationMessage": "Please select issue type and enter message"
+  },
+  "ownerOrders": {
+    "orders": "Orders",
+    "ordersCompletedMonth": "ORDERS COMPLETED THIS MONTH",
+    "currentlyWorking": "Currently Working",
+    "planRestriction": "Values are visible only on Growth and Business plans",
+    "searchPlaceholder": "Search by name, ID...",
+    "loadingOrders": "Loading orders...",
+    "noOrdersFound": "No orders found",
+    "details": "Details",
+    "collapse": "Collapse",
+    "orderDetails": "Order Details",
+    "customerDetails": "Customer Details",
+    "orderId": "Order ID",
+    "status": "Status",
+    "paymentMode": "Payment Mode",
+    "orderedAt": "Ordered At",
+    "name": "Name",
+    "phone": "Phone",
+    "email": "Email",
+    "deliveryAddress": "Delivery Address",
+    "priceSummary": "Price Summary",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "deliveryCharge": "Delivery Charge",
+    "total": "Total",
+    "paymentScreenshot": "Payment Screenshot",
+    "viewScreenshot": "View Screenshot",
+    "downloadImage": "Download image",
+    "products": "Products",
+    "product": "Product",
+    "price": "Price",
+    "qty": "Qty",
+    "cancelOrder": "Cancel Order",
+    "reasonCancellation": "Reason for cancellation",
+    "failedToCancelOrder": "Failed to cancel order",
+    "orderCancelledSuccessfully": "Order cancelled successfully",
+    "orderStatusUpdated": "Order status updated to {{status}}",
+    "close": "Close",
+    "confirmCancel": "Confirm Cancel",
+    "cancelling": "Cancelling...",
+    "updating": "Updating...",
+    "processing": "Processing...",
+    "approveRefund": "Approve Refund",
+    "rejectRefund": "Reject Refund",
+    "failedToRejectRefund": "Failed to reject refund",
+    "failedToApproveRefund": "Failed to approve refund",
+    "reasonForCancellation": "Reason for cancellation",
+    "refundApproved": "Refund approved",
+    "failedToUpdateStatus": "Failed to update order status",
+    "paymentPendingUPI": "Customer has not completed the payment yet via UPI.",
+    "paymentConfirmedNote": "Payment confirmed — ready for delivery",
+    "planUsage": "{{used}} of {{limit}} used ({{percentage}}%) by your current plan",
+    "statusLabels": {
+      "all": "All",
+      "new": "New",
+      "paid": "Paid",
+      "payment_verified": "Payment Verified",
+      "confirmed": "Confirmed",
+      "out_for_delivery": "Out for Delivery",
+      "completed": "Completed",
+      "cancelled": "Cancelled",
+      "refunded": "Refunded"
+    },
+    "planUnavailable": "Plan details could not be loaded"
+  },
+  "ownerEarnings": {
+    "totalEarnings": "Total Earnings",
+    "monthlyEarnings": "Monthly Earnings",
+    "pendingPayments": "Pending Payments",
+    "totalOrders": "Total Orders",
+    "avgOrderValue": "Avg Order Value",
+    "upgradeMonthlyEarnings": "Upgrade your plan to view monthly earnings",
+    "upgradeAvgOrderValue": "Upgrade your plan to view average order value",
+    "revenueTrend": "Revenue Trend",
+    "revenueSelectedPeriod": "Revenue over selected period",
+    "revenueUpgrade": "Upgrade your plan to view revenue trends",
+    "liveOrderStatus": "Live Order Status",
+    "orderDistribution": "Distribution of orders",
+    "orderTrackingUpgrade": "Upgrade your plan to view order status insights",
+    "upgradeGrowthChart": "Upgrade to Growth to unlock interactive charts",
+    "paymentMethods": "Payment Methods",
+    "ordersByPayment": "Orders by payment type",
+    "paymentAnalyticsUpgrade": "Upgrade your plan to view payment method breakdown",
+    "upgradeGrowthPayments": "Upgrade to Growth to unlock full payment analytics",
+    "topProducts": "Top Products",
+    "revenueByProduct": "Revenue by product",
+    "topProductsUpgrade": "Upgrade to Growth or Business plan",
+    "noProductData": "No product data available",
+    "ordersCsv": "orders.csv",
+    "copyright": "© Copyright 2025. All Rights Reserved by",
+    "orders": "Orders",
+    "exportCSV": "Export CSV",
+    "exportPDF": "Export PDF",
+    "searchOrders": "Search orders...",
+    "advancedFiltersLocked": "Advanced order filters available in paid plans",
+    "orderId": "Order ID",
+    "date": "Date",
+    "time": "Time",
+    "customer": "Customer",
+    "whatsapp": "WhatsApp",
+    "payment": "Payment",
+    "amount": "Amount",
+    "status": "Status",
+    "noOrders": "No orders found",
+    "prev": "Prev",
+    "next": "Next",
+    "upgradeFilters": "Upgrade to unlock advanced filters"
+  },
+  "ownerDashboard": {
+    "sales": "Sales",
+    "orders": "Orders",
+    "subscriptionProducts": "Subscription & Products",
+    "activePlan": "Active Plan",
+    "currentPlan": "Current Plan",
+    "comparedLastPeriod": "Compared to last period",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "thisMonth": "This Month",
+    "lastMonth": "Last Month",
+    "locked": "Locked",
+    "total": "Total",
+    "subscriptionUpgrade": "Subscription details are not available for your current plan ",
+    "notAvailable": "Not available",
+    "planOrders": "Plan Orders",
+    "products": "Products",
+    "categories": "Categories",
+    "performanceOverview": "Performance Overview",
+    "revenueAnalytics": "Revenue Analytics",
+    "revenueUpgrade": "Upgrade your plan to view revenue trends",
+    "orderAnalytics": "Order Analytics",
+    "orderUpgrade": "Upgrade to unlock order trends",
+    "salesSummary": "Sales Summary",
+    "salesSummaryDesc": "Weekly & Monthly performance overview",
+    "paymentSplit": "Payment Split",
+    "paymentSplitUpgrade": "Upgrade to unlock payment split analytics",
+    "stockReport": "Stock Report",
+    "stockUpgrade": "Upgrade to unlock stock report analytics",
+    "topProducts": "Top Selling Products",
+    "topProductsUpgrade": "Upgrade to unlock top selling products analytics",
+    "loadingDashboard": "Loading Dashboard...",
+    "copyright": "© Copyright 2025. All Rights Reserved by",
+    "publicShopTitle": "Your Public Shop",
+    "publicShopDesc": "Share your shop with customers",
+    "showQr": "Show QR Code",
+    "loadingQr": "Loading QR...",
+    "qrAutoHide": "QR will auto-hide in 60 seconds",
+    "publicShopLink": "Public Shop Link",
+    "share": "Share",
+    "downloadPdf": "Download PDF",
+    "revenueOverview": "Revenue Overview",
+    "revenueRangeDesc": "Rs. based on time range",
+    "ordersOverview": "Orders Overview",
+    "ordersPerRange": "Orders per {{range}}",
+    "paymentDistribution": "Payment method distribution",
+    "payments": "Payments",
+    "topSellingProducts": "Top Selling Products",
+    "bestPerformingItems": "Best performing items",
+    "topFive": "Top 5",
+    "unitsSold": "{{count}} units sold",
+    "perUnit": "₹{{price}} per unit",
+    "noSalesData": "No sales data available",
+    "upgradeUnlock": "Upgrade plan to unlock",
+    "higherPlanMessage": "{{type}} insights for {{range}} are available on higher plans",
+    "upgradeSuggestion": "Upgrade to Growth or Business plan",
+    "week": "Week",
+    "month": "Month",
+    "year": "Year",
+    "recentOrders": "Recent Orders",
+    "recentOrdersDesc": "Latest 5 orders overview",
+    "viewAll": "View All Orders",
+    "noRecentOrders": "No recent orders found",
+    "warehouseStock": "Warehouse Stock",
+    "inventoryAlerts": "Inventory alerts & availability",
+    "lowStock": "Low Stock",
+    "outOfStock": "Out of Stock",
+    "viewProducts": "View Products",
+    "lowStockProducts": "Low Stock Products",
+    "outOfStockProducts": "Out of Stock Products",
+    "noProductsFound": "All good! No products found",
+    "stock": "Stock"
+  },
+  "ownerInventory": {
+    "products": "Products",
+    "categories": "Categories",
+    "lowStockItems": "Low Stock Items",
+    "needsAttention": "Needs immediate attention",
+    "outOfStockItems": "Out of Stock Items",
+    "reviewRestock": "Review & restock products",
+    "valueRestriction": "Values are visible only on Growth and Business plans",
+    "categoryStock": "Category Stock",
+    "inventory": "Inventory",
+    "categoryStockUpgrade": "Upgrade to Retail plan to unlock category-wise inventory insights.",
+    "salesVsStock": "Sales vs Stock",
+    "salesVsStockUpgrade": "Upgrade to Retail plan to view sales and stock trends.",
+    "week": "Week",
+    "month": "Month",
+    "sales": "Sales",
+    "stock": "Stock",
+    "shopOfferCard": "Shop Offer Card",
+    "shopOfferUpgrade": "Upgrade to Retail plan to view shop offers.",
+    "copyright": "© Copyright 2025. All Rights Reserved by",
+    "addCategory": "Add Category",
+    "addNewCategory": "Add New Category",
+    "editCategory": "Edit Category",
+    "categoryNamePlaceholder": "Category name (e.g. Grocery)",
+    "noCategories": "No categories created yet",
+    "createFirstCategory": "Create your first category",
+    "organizeProducts": "Categories help organize your products",
+    "saveCategory": "Save Category",
+    "saving": "Saving...",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "categoryCreated": "Category created successfully",
+    "categoryUpdated": "Category updated successfully",
+    "categoryDeleted": "Category deleted successfully",
+    "saveFailed": "Failed to save category",
+    "deleteFailed": "Failed to delete category",
+    "shopOffer": "Shop Offer",
+    "shopOfferDesc": "Display an offer banner to customers on your shop page",
+    "liveOffer": "LIVE OFFER",
+    "offerName": "OFFER NAME",
+    "discountPercent": "DISCOUNT %",
+    "offerNamePlaceholder": "New Year Sale",
+    "discountPlaceholder": "10",
+    "activateOffer": "Activate Offer",
+    "activateOfferDesc": "Customers will see this on shop page",
+    "saveOffer": "Save Offer",
+    "offerUpdateFailed": "Failed to update offer",
+    "searchProducts": "Search products...",
+    "sortBy": "Sort By",
+    "sortNameAsc": "Name (A–Z)",
+    "sortNameDesc": "Name (Z–A)",
+    "sortPriceAsc": "Price (Low → High)",
+    "sortPriceDesc": "Price (High → Low)",
+    "sortStockAsc": "Stock (Low → High)",
+    "sortStockDesc": "Stock (High → Low)",
+    "addProduct": "Add Product",
+    "product": "Product",
+    "price": "Price",
+    "category": "Category",
+    "status": "Status",
+    "cod": "COD",
+    "upi": "UPI",
+    "deliveryCharge": "Delivery Charge",
+    "actions": "Actions",
+    "active": "Active",
+    "inactive": "Inactive",
+    "bestSeller": "Best Seller",
+    "units": "units",
+    "inStock": "in stock",
+    "outOfStock": "out of stock",
+    "loadingProducts": "Loading products...",
+    "noProductsFound": "No products found",
+    "adjustFilters": "Try adjusting filters or add a new product",
+    "deleteConfirm": "Are you sure you want to delete this product?",
+    "productAdded": "Product added successfully",
+    "productUpdated": "Product updated successfully",
+    "productSaveFailed": "Failed to save product. Please try again.",
+    "editProduct": "Edit Product",
+    "enterProductDetails": "Enter product details",
+    "basicInformation": "Basic Information",
+    "pricing": "Pricing",
+    "delivery": "Delivery",
+    "paymentOptions": "Payment Options",
+    "additionalInfo": "Additional Info",
+    "productImages": "Product Images",
+    "productName": "Product Name",
+    "description": "Description",
+    "mrp": "MRP (₹)",
+    "offerPercent": "Offer %",
+    "sellingPrice": "Selling Price (optional)",
+    "allowUpiPayments": "Allow UPI Payments",
+    "allowCashOnDelivery": "Allow Cash on Delivery",
+    "deliveryDetails": "Delivery Details",
+    "highlights": "Highlights",
+    "warrantyInfo": "Warranty Info",
+    "selectCategory": "Select category",
+    "saveProduct": "Save Product",
+    "updateProduct": "Update Product",
+    "updating": "Updating...",
+    "processing": "Processing...",
+    "deliveryDetailsPlaceholder": "Ships within 3–5 business days | Free delivery above ₹500 | Express delivery available",
+    "highlightsPlaceholder": "Eco-friendly | Limited Edition | Best Seller | Handcrafted | Multi-purpose",
+    "warrantyInfoPlaceholder": " 1 Year Manufacturer Warranty | Covers Defects Only | Replace or Repair | Service Centers Available",
+    "remove": "Remove",
+    "selected": "Selected",
+    "addImages": "Add Images",
+    "paymentOption1": "Per-product payment settings are not available while adding a new product.",
+    "paymentOption2": "This product will use your store’s default UPI and Cash on Delivery settings.Upgrade your plan to customize payment methods per product.",
+    "productOffersLocked": "Product offers available on Growth plan and above",
+    "productDesc": "[Product Name] (Primary Variant, Secondary Variant) | Top Selling Point | Technical/Quality Spec | Usage Benefit | Durability/Warranty | Additional Highlight",
+    "planImageLimit": "Plan allows up to {{maxImages}} images per product",
+    "planImageLimitError": "You can add only {{remainingSlots}} more images on your plan",
+    "addMoreImages": "Add up to {{remainingSlots}} more images",
+    "sellingPriceHolder": "Auto-calculated",
+    "inStockProduct": "In Stock",
+    "deleteCategory": "Delete category",
+    "categoryExists": "This category already exists",
+    "confirmDeleteCategory": "Delete this category?",
+    "validationName": "Please enter the product name",
+    "validationMrp": "Please enter a valid MRP",
+    "validationSelling": "Selling price cannot be higher than the MRP",
+    "validationCategory": "Please choose a category",
+    "validationDiscount": "Discount must be between 0 and 100 percent"
+  },
+  "shopSettings": {
+    "businessUpdateSuccess": "Business info updated successfully",
+    "businessUpdateFail": "Failed to update business info",
+    "shopActivated": "Shop activated successfully",
+    "shopActivateFail": "Failed to activate shop",
+    "shopDeactivated": "Shop deactivated successfully",
+    "shopDeactivateFail": "Failed to deactivate shop"
+  },
+  "terms": {
+    "title": "Terms & Conditions",
+    "intro": "Welcome to Qshopn. By accessing or using our platform, website, or services, you agree to comply with and be bound by the following Terms and Conditions. Please read them carefully before using our services.",
+    "sections": [
+      {
+        "h": "1. Acceptance of Terms",
+        "p": "By registering, accessing, or using Qshopn, you confirm that you accept these Terms and agree to abide by them. If you do not agree, please do not use our services."
+      },
+      {
+        "h": "2. User Accounts",
+        "p": "You are responsible for maintaining the confidentiality of your account credentials and for all activities that occur under your account. You agree to provide accurate and complete information during registration."
+      },
+      {
+        "h": "3. Use of Services",
+        "p": "You agree to use Qshopn only for lawful purposes. You must not misuse the platform, attempt unauthorized access, interfere with system security, or engage in fraudulent activities."
+      },
+      {
+        "h": "4. Payments & Transactions",
+        "p": "All payments made through Qshopn must be accurate and authorized. We are not responsible for transaction failures caused by third-party payment providers or banks."
+      },
+      {
+        "h": "5. Intellectual Property",
+        "p": "All content, branding, logos, and materials available on Qshopn are the intellectual property of Qshopn unless otherwise stated. Unauthorized use or reproduction is strictly prohibited."
+      },
+      {
+        "h": "6. Limitation of Liability",
+        "p": "Qshopn shall not be held liable for any direct, indirect, incidental, or consequential damages arising from the use or inability to use the platform."
+      },
+      {
+        "h": "7. Termination",
+        "p": "We reserve the right to suspend or terminate accounts that violate these Terms without prior notice."
+      },
+      {
+        "h": "8. Changes to Terms",
+        "p": "We may update these Terms & Conditions from time to time. Continued use of the platform after changes constitutes acceptance of the revised Terms."
+      },
+      {
+        "h": "9. Contact Us",
+        "p": "If you have any questions about these Terms, please contact us at theadvue@qshopn.com"
+      }
+    ],
+    "updated": "Last updated: February 2026",
+    "backHome": "← Back to home"
+  }
+}
