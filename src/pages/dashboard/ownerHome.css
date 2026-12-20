@@ -23,10 +23,12 @@ body:has(.qs-home) header .text-xs { font-weight: 500; }
 
 /* ---------- Page background with soft waves ---------- */
 .qs-home {
-  background-color: #c9e9fb;
-  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%201440%20900%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%20170C220%2060%20430%20290%20720%20190S1200%2030%201440%20130V330C1180%20230%20960%20390%20690%20370S220%20250%200%20360Z%27%20fill%3D%27%23a3daf6%27%20fill-opacity%3D%27.75%27%2F%3E%3Cpath%20d%3D%27M0%20330C260%20250%20420%20440%20760%20390S1220%20250%201440%20330V430C1180%20370%20940%20520%20720%20490S260%20380%200%20450Z%27%20fill%3D%27%23ffffff%27%20fill-opacity%3D%27.45%27%2F%3E%3Cpath%20d%3D%27M0%20640C260%20530%20470%20730%20760%20650S1220%20470%201440%20560V770C1200%20690%20980%20830%20760%20810S260%20690%200%20800Z%27%20fill%3D%27%2393d1f4%27%20fill-opacity%3D%27.7%27%2F%3E%3Cpath%20d%3D%27M0%20800C300%20720%20520%20880%20840%20830S1260%20720%201440%20770V860C1180%20830%201000%20900%20760%20890S260%20840%200%20870Z%27%20fill%3D%27%23ffffff%27%20fill-opacity%3D%27.45%27%2F%3E%3C%2Fsvg%3E");
-  background-size: 100% 900px;
-  background-repeat: repeat-y;
+  background-color: #cfe9f8;
+  background-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%201440%20220%27%20preserveAspectRatio%3D%27none%27%3E%3Cpath%20d%3D%27M0%20120C300%2070%20560%20150%20860%20110S1250%2060%201440%2090V220H0Z%27%20fill%3D%27%23c2e3f6%27%2F%3E%3C%2Fsvg%3E");
+  background-size: 100% 220px;
+  background-position: bottom;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
 
 /* ---------- Header (only while the home page is shown) ---------- */
