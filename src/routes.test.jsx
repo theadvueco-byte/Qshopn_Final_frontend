@@ -33,6 +33,14 @@ describe("Routing & useShopCode", () => {
     expect(isSubdomainHost("localhost")).toBe(false);
   });
 
+  it("treats free hosting links (Vercel, Netlify) as the main site, not a shop", () => {
+    expect(isSubdomainHost("qshopn-final-frontend.vercel.app")).toBe(false);
+    expect(isSubdomainHost("my-app.netlify.app")).toBe(false);
+    expect(isSubdomainHost("branch-xyz-advues-projects.vercel.app")).toBe(false);
+    // real shop links still work
+    expect(isSubdomainHost("gnw1j8.qshopn.com")).toBe(true);
+  });
+
   it("extracts shopCode from route params and caches activeShopCode", () => {
     render(
       <MemoryRouter initialEntries={["/gnw1j8/product/16"]}>

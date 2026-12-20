@@ -1,7 +1,8 @@
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import ShopRoutes from "./ShopRoutes";
 import MainRoutes from "./MainRoutes";
- 
+import { isHostingDomain } from "./lib/useShopCode";
+
 const App = () => {
   const subdomainMode = isSubdomain();
 
@@ -44,6 +45,9 @@ function isSubdomain() {
 
     return firstPath && !systemRoutes.includes(firstPath);
   }
+
+  // Free hosting links (e.g. my-app.vercel.app) are the main site, not a shop.
+  if (isHostingDomain(hostname)) return false;
 
   if (parts.length < 3) return false;
 

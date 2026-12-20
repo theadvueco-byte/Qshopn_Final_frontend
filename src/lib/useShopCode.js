@@ -20,7 +20,26 @@ const SHOP_SUB_ROUTES = new Set([
   "support",
 ]);
 
+// Free hosting domains (Vercel, Netlify, ...) put the project name in front of
+// their own domain. That name is NOT a shop code, so these hosts are always the
+// main site. Shops live on <code>.qshopn.com (or <code>.localhost in dev).
+const HOSTING_DOMAINS = [
+  "vercel.app",
+  "netlify.app",
+  "pages.dev",
+  "onrender.com",
+  "github.io",
+  "web.app",
+  "firebaseapp.com",
+];
+
+export function isHostingDomain(hostname = window.location.hostname) {
+  const host = String(hostname).toLowerCase();
+  return HOSTING_DOMAINS.some((d) => host === d || host.endsWith(`.${d}`));
+}
+
 export function isSubdomainHost(hostname = window.location.hostname) {
+  if (isHostingDomain(hostname)) return false;
   const parts = hostname.split(".");
   return (
     (parts.length > 2 && !["www", "app", "admin"].includes(parts[0].toLowerCase())) ||
